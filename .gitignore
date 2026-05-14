@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# hl-vault local cache (parquet + summary JSON)
+data/
